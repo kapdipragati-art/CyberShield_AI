@@ -1,0 +1,12 @@
+body{
+    background:#0d1117;
+}
+
+.card{
+    border-radius:15px;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    transition:.3s;
+}
