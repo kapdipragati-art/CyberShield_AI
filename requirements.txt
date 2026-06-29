@@ -1,0 +1,7 @@
+Flask
+Flask-SQLAlchemy
+Flask-Bcrypt
+requests
+python-whois
+gunicorn
+reportlab
